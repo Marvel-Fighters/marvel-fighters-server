@@ -1,0 +1,126 @@
+{
+  "version": "1.0.0",
+  "channel": "stable",
+  "releasedAt": "2026-12-25",
+  "manifestUrl": "./manifest-files.json",
+  "updateSource": {
+    "mode": "same-origin",
+    "configured": false,
+    "url": ""
+  },
+  "notes": [
+    "Lanzamiento 1.0.0 del sistema local offline y actualizaciones seguras",
+    "Guardado persistente doble en IndexedDB + localStorage con copia de respaldo automática y verificación de integridad",
+    "Almacenamiento offline con Cache API y Service Worker (caché activa + caché temporal de actualización)",
+    "Actualizador por diferencias (manifiesto con hash SHA-256): solo descarga archivos modificados, muestra porcentaje, no interrumpe combates y conserva la versión anterior si falla",
+    "Servidor local opcional incluido (scripts/start-local-server.mjs) en 127.0.0.1 sin publicar el juego en internet"
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "notes": [
+        "Lanzamiento 1.0.0 del sistema local offline y actualizaciones seguras",
+        "Guardado persistente doble en IndexedDB + localStorage con copia de respaldo automática y verificación de integridad",
+        "Almacenamiento offline con Cache API y Service Worker (caché activa + caché temporal de actualización)",
+        "Actualizador por diferencias (manifiesto con hash SHA-256): solo descarga archivos modificados, muestra porcentaje, no interrumpe combates y conserva la versión anterior si falla",
+        "Servidor local opcional incluido (scripts/start-local-server.mjs) en 127.0.0.1 sin publicar el juego en internet"
+      ]
+    },
+    {
+      "version": "0.24",
+      "notes": [
+        "Avisos de actualización simplificados: muestra \"No hay actualizaciones\" si estás al día y \"vX.XX encontrada, ¿desea actualizar?\" cuando hay una nueva versión",
+        "La pantalla de inicio ahora muestra únicamente el nombre MARVEL FIGHTERS y \"Presiona cualquier tecla para continuar\" sobre un fondo sólido (sin transparencia ni menú detrás)",
+        "En móvil/tablet dice \"Toca la pantalla para continuar\" y el menú principal aparece únicamente después de pulsar"
+      ]
+    },
+    {
+      "version": "0.23",
+      "notes": [
+        "Nuevo sistema de actualización interna sin volver a descargar el juego (Service Worker offline en web/PWA + caché OTA en IndexedDB para copias locales, APK y EXE)",
+        "En Más opciones → \"Actualización interna\" puedes guardar un enlace público de actualización, aplicar un archivo .html de parche o instalar el juego como app",
+        "Opción de seguridad \"Restaurar versión base\" para volver al archivo original cuando quieras"
+      ]
+    },
+    {
+      "version": "0.22",
+      "notes": [
+        "Quitado el texto \"Duelo Arcano · 2D\" de arriba de MARVEL FIGHTERS",
+        "La etiqueta de versión ahora aparece en la esquina inferior izquierda",
+        "Nueva pantalla de carga animada y pantalla intermedia antes del menú principal"
+      ]
+    },
+    {
+      "version": "0.21",
+      "notes": [
+        "Comprobación automática de actualizaciones sin errores 403 y nuevo historial de novedades por versión (Update Log)"
+      ]
+    },
+    {
+      "version": "0.20",
+      "notes": [
+        "Descarga simultánea de marvel-fighters.html y Jugar-sin-compilar.bat en un solo clic"
+      ]
+    },
+    {
+      "version": "0.19",
+      "notes": [
+        "Nuevo botón directo \"▶ Jugar sin compilar\" con lanzador .bat mejorado para Windows"
+      ]
+    },
+    {
+      "version": "0.18",
+      "notes": [
+        "Configuración simplificada, barra de volumen real (0–100%), detección automática de móvil y ventana unificada de progreso"
+      ]
+    },
+    {
+      "version": "0.17",
+      "notes": [
+        "Kit EXE mejorado con Jugar-sin-compilar.bat offline"
+      ]
+    },
+    {
+      "version": "0.16",
+      "notes": [
+        "Generador integrado de Kit APK (Capacitor) y Kit EXE (Electron) en ZIP"
+      ]
+    },
+    {
+      "version": "0.15",
+      "notes": [
+        "Arreglados errores 403 al actualizar y añadidos códigos MF1 para transferir progreso"
+      ]
+    },
+    {
+      "version": "0.14",
+      "notes": [
+        "Adaptación para móvil / Android WebView (safe-area-inset, scroll en modales, botón Atrás, manifiesto PWA e iconos)"
+      ]
+    },
+    {
+      "version": "0.13",
+      "notes": [
+        "Choque interactivo (Clash) mejorado para rayos y proyectiles/cartas y botones táctiles más grandes"
+      ]
+    },
+    {
+      "version": "0.12",
+      "notes": [
+        "Controles táctiles para PvP local (J1 y J2) con íconos SVG y corrección del bloqueo de J2"
+      ]
+    },
+    {
+      "version": "0.11",
+      "notes": [
+        "Optimización de rendimiento móvil y bloqueo de menú/selección al mantener pulsado"
+      ]
+    },
+    {
+      "version": "0.10",
+      "notes": [
+        "Cuadro de Doom en Canvas 2D, nuevos diseños Infinity War, especiales de Hulkbuster y Black Panther, y descarga HTML visible"
+      ]
+    }
+  ]
+}

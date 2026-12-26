@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "channel": "stable",
+  "releasedAt": "2026-12-25",
+  "totalBytes": 1621983,
+  "files": [
+    {
+      "path": "./",
+      "size": 1326245,
+      "hash": "5e6808bb00c5cb885aba81b13d5f77361f9c872544054ac399a9790c717eaec7",
+      "required": true
+    },
+    {
+      "path": "./manifest.webmanifest",
+      "size": 870,
+      "hash": "e3cf915b223ef30665947ced8804bfd181182d2d5eee976dc790145fa5a93fb1",
+      "required": true
+    },
+    {
+      "path": "./icon.svg",
+      "size": 1584,
+      "hash": "3d314dc56c41d2062be038b3ec349c3dad9777b72af27df63e88325949d271d6",
+      "required": true
+    },
+    {
+      "path": "./apple-touch-icon.png",
+      "size": 24252,
+      "hash": "5f2e0e51c26624e4d6421fca2a014b9a32536370985736fcf43674489a7370e8",
+      "required": true
+    },
+    {
+      "path": "./pwa-192x192.png",
+      "size": 26453,
+      "hash": "9e5013656d78898c1546bf13d6066d9b6ea7a713549dea42b236b52008732732",
+      "required": true
+    },
+    {
+      "path": "./pwa-512x512.png",
+      "size": 117821,
+      "hash": "8cab14f30ba3e55e1cb51fc4f708d53f89b9eba0d2dc5461dc5e964f2b6d9b97",
+      "required": true
+    },
+    {
+      "path": "./pwa-maskable-512x512.png",
+      "size": 110939,
+      "hash": "f465cd81c6b2d50447ae29ad195af2b76c2ac2d4444f1c4441d4171c376057e8",
+      "required": true
+    },
+    {
+      "path": "./sw.js",
+      "size": 13819,
+      "hash": "20a6d52f9bd14af102065dc58fe09bf5baadd0626e8239494aeb3a889d4bd321",
+      "required": true
+    }
+  ]
+}
