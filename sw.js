@@ -5,6 +5,7 @@ const MF_ROLLBACK_CACHE = "mf-rollback-cache-v1";
 const ESSENTIAL_PRECACHE = [
   "./",
   "./manifest.webmanifest",
+  "./favicon-32x32.png",
   "./icon.svg",
   "./apple-touch-icon.png",
   "./pwa-192x192.png",

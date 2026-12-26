@@ -1,19 +1,25 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "channel": "stable",
-  "releasedAt": "2026-12-25",
-  "totalBytes": 1621983,
+  "releasedAt": "2026-12-26",
+  "totalBytes": 1996627,
   "files": [
     {
       "path": "./",
-      "size": 1326245,
-      "hash": "5e6808bb00c5cb885aba81b13d5f77361f9c872544054ac399a9790c717eaec7",
+      "size": 1326295,
+      "hash": "f252202f9c3708cb9bcde2d48edf97da4ff534e771c7dfd37f435f9bb3973617",
       "required": true
     },
     {
       "path": "./manifest.webmanifest",
-      "size": 870,
-      "hash": "e3cf915b223ef30665947ced8804bfd181182d2d5eee976dc790145fa5a93fb1",
+      "size": 993,
+      "hash": "0d132ec9816db6947f3fb4c1d8dc3473110c84f18663b9b7f62e0dd37ee981e5",
+      "required": true
+    },
+    {
+      "path": "./favicon-32x32.png",
+      "size": 2792,
+      "hash": "c4032953cddeb374c0be3b2aa4e330c3ebea832d7131da1cd387eb1b06604bed",
       "required": true
     },
     {
@@ -24,32 +30,32 @@
     },
     {
       "path": "./apple-touch-icon.png",
-      "size": 24252,
-      "hash": "5f2e0e51c26624e4d6421fca2a014b9a32536370985736fcf43674489a7370e8",
+      "size": 54444,
+      "hash": "580a6eaea3f7b066ade2552f4149760385f59967e781d75749c667a862b0ed54",
       "required": true
     },
     {
       "path": "./pwa-192x192.png",
-      "size": 26453,
-      "hash": "9e5013656d78898c1546bf13d6066d9b6ea7a713549dea42b236b52008732732",
+      "size": 60361,
+      "hash": "3ec4e59fed4fd5a8b0d998b13d4db31a7b0a2ddc1141a7859fd08a4af6a91517",
       "required": true
     },
     {
       "path": "./pwa-512x512.png",
-      "size": 117821,
-      "hash": "8cab14f30ba3e55e1cb51fc4f708d53f89b9eba0d2dc5461dc5e964f2b6d9b97",
+      "size": 310347,
+      "hash": "3da240cdf4b49a81881da02f656e5a5b4c173ef0d56e96c1717848ad4e296670",
       "required": true
     },
     {
       "path": "./pwa-maskable-512x512.png",
-      "size": 110939,
-      "hash": "f465cd81c6b2d50447ae29ad195af2b76c2ac2d4444f1c4441d4171c376057e8",
+      "size": 225967,
+      "hash": "0362675cedc7047a4a5edd1dcfabea5afca28275ea7743870511be04e5931e08",
       "required": true
     },
     {
       "path": "./sw.js",
-      "size": 13819,
-      "hash": "20a6d52f9bd14af102065dc58fe09bf5baadd0626e8239494aeb3a889d4bd321",
+      "size": 13844,
+      "hash": "f5c18bf0b9a295acf311af5c5ed095177a16b148400b12f1326cd36298e12429",
       "required": true
     }
   ]

@@ -1,21 +1,27 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "channel": "stable",
-  "releasedAt": "2026-12-25",
+  "releasedAt": "2026-12-26",
   "manifestUrl": "./manifest-files.json",
   "updateSource": {
-    "mode": "same-origin",
-    "configured": false,
-    "url": ""
+    "mode": "remote",
+    "configured": true,
+    "url": "https://marvel-fighters.github.io/marvel-fighters-updates"
   },
   "notes": [
-    "Lanzamiento 1.0.0 del sistema local offline y actualizaciones seguras",
-    "Guardado persistente doble en IndexedDB + localStorage con copia de respaldo automática y verificación de integridad",
-    "Almacenamiento offline con Cache API y Service Worker (caché activa + caché temporal de actualización)",
-    "Actualizador por diferencias (manifiesto con hash SHA-256): solo descarga archivos modificados, muestra porcentaje, no interrumpe combates y conserva la versión anterior si falla",
-    "Servidor local opcional incluido (scripts/start-local-server.mjs) en 127.0.0.1 sin publicar el juego en internet"
+    "Nuevo favicon e iconos PNG oficiales (32x32, 180x180, 192x192 y 512x512)",
+    "Eliminado el texto secundario que aparecía debajo de los nombres de los personajes en el selector",
+    "Actualización de prueba del sistema automático desde GitHub Pages"
   ],
   "changelog": [
+    {
+      "version": "1.0.1",
+      "notes": [
+        "Nuevo favicon e iconos PNG oficiales (32x32, 180x180, 192x192 y 512x512)",
+        "Eliminado el texto secundario que aparecía debajo de los nombres de los personajes en el selector",
+        "Actualización de prueba del sistema automático desde GitHub Pages"
+      ]
+    },
     {
       "version": "1.0.0",
       "notes": [
